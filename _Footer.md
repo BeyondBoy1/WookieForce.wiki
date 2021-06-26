@@ -4,8 +4,7 @@
 ***
 
 
-A discord bot called MasterWookie is being created to assist in:
-* Interview ticket creation
+A discord bot called MasterWookie is being created to assist:
 * Local clan search
 
 ***
